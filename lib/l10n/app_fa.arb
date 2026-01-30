@@ -1,0 +1,48 @@
+{
+    "postalId": "بارکد پستی",
+    "inquiry": "استعلام",
+    "enterPostalId": "لطفا بارکد پستی را وارد کنید",
+    "postalId24": "بارکد پستی باید ۲۴ رقمی باشد",
+    "fromClipboard": "از کلیپ بورد",
+    "noName": "بدون نام",
+    "boxContent": "محتویات بسته",
+    "serviceType": "نوع سرویس",
+    "origin": "مبدا",
+    "originPostOffice": "دفتر پستی مبدا",
+    "destination": "مقصد",
+    "senderName": "نام فرستنده",
+    "receiverName": "نام گیرنده",
+    "weight": "وزن",
+    "price": "هزینه پستی",
+    "moreInfo": "اطلاعات بیشتر",
+    "back": "برگشت",
+    "trackingPostalGoods": "رهگیری مرسوله‌های پستی",
+    "recentTracking": "استعلام‌های اخیر",
+    "errorOccurred": "متاسفانه خطایی رخ داده!",
+    "designedWithLove": "Designed with love.",
+    "connectIranianIP": "اتصال با ip ایران",
+    "ipDescription": "لطفا برای اینکه سامانه پست درست کار کند VPN خود را خاموش کنید :)",
+    "turnedOff": "خاموش کردم",
+    "deleteTrackingNumber": "حذف کد رهگیری",
+    "loading": "در حال بارگذاری...",
+    "thisTrackingNumber": "ای کد رهگیری",
+    "confirmDelete": "آیا مطمئنی که میخوای {name} رو حذف کنی؟",
+    "@confirmDelete": {
+      "placeholders": {
+        "name": {
+          "type": "String"
+        }
+      }
+    },
+    "copyTrackingNumber": "کپی کد رهگیری",
+    "editName": "ویرایش نام",
+    "copy": "کپی",
+    "copied": "کپی شد",
+    "shouldEnterAName": "لطفا یک نام برای مرسوله خود انتخاب کنید.",
+    "packageName": "نام مرسوله",
+    "delete": "حذف",
+    "save": "ذخیره",
+    "yes": "آره",
+    "no": "نه",
+    "settings": "تنظیمات"
+}
